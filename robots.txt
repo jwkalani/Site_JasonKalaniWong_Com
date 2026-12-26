@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jasonkalaniwong.com/sitemap.xml
