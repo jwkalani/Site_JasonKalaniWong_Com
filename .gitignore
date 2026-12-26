@@ -16,3 +16,5 @@ User_Created_Projects/
 .env.*
 .credentials.json
 client_secret*.json
+
+versions/
